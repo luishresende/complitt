@@ -12,10 +12,11 @@ This repository contains the **extended, multi-task version** of CompLiTT. Compa
 
 ## 📚 Publications & Versions
 
-| Version | Paper | Code | Results |
-|---------|-------|------|---------|
-| **v2 — Multi-task adaptive pipeline** *(this branch)* | Paper under review — details will be added once published | current branch | [Drive folder](https://drive.google.com/drive/folders/1kXxPYuZGkzp49NQSG3KQalWa4nnWYV4b?usp=drive_link) |
-| **v1 — Original CompLiTT** | *"CompLiTT: An end-to-end pipeline for processing and summarizing historical books"*, OL2A 2026 — accepted, in press | [`v1` branch](https://github.com/luishresende/complitt/tree/v1) | [Drive folder](https://drive.google.com/drive/folders/1mMKY8ry4GjUa8ofzVkv5VJKde4sF3D_A?usp=drive_link) |
+| Version                                               | Paper                                                                                                                                                                 | Code                                                                               | Results                                                                                                 |
+| ----------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------- |
+| **Master's dissertation**                             | *"CompLiTT: Knowledge Extraction from Digitized Historical Books under OCR"*                                                                                          | [`CompLiTT-Master-Thesis`](https://github.com/luishresende/CompLiTT-Master-Thesis) | [Drive folder](https://drive.google.com/drive/folders/1gnjNtRn64netegMkKjb0mczChu543WtG?usp=sharing)    |
+| **v2 — Multi-task adaptive pipeline** *(this branch)* | *"Unified Knowledge Extraction from Historical Books: An Adaptive Multi-Task LLM Pipeline"*, IEEE-CH 2026 — [DOI](https://doi.org/10.1109/IEEE-CH69852.2026.11780219) | current branch                                                                     | [Drive folder](https://drive.google.com/drive/folders/1kXxPYuZGkzp49NQSG3KQalWa4nnWYV4b?usp=drive_link) |
+| **v1 — Original CompLiTT**                            | *"CompLiTT: An end-to-end pipeline for processing and summarizing historical books"*, OL2A 2026 — accepted, in press                                                  | [`v1` branch](https://github.com/luishresende/complitt/tree/v1)                    | [Drive folder](https://drive.google.com/drive/folders/1mMKY8ry4GjUa8ofzVkv5VJKde4sF3D_A?usp=drive_link) |
 
 > The original pipeline that accompanies the first paper is preserved in the [`v1` branch](https://github.com/luishresende/complitt/tree/v1).
 
@@ -286,11 +287,13 @@ setup, and usage instructions.
 
 ## 📄 Citation
 
-This multi-task version extends the original CompLiTT pipeline:
+If you use this multi-task version, please cite:
+
+> L. Resende, A. Bravo, B. Ribeiro, and R. Lopes, "Unified Knowledge Extraction from Historical Books: An Adaptive Multi-Task LLM Pipeline," in *2026 IEEE International Conference on Cyber Humanities (IEEE-CH)*, Venice, Italy, 2026, doi: [10.1109/IEEE-CH69852.2026.11780219](https://doi.org/10.1109/IEEE-CH69852.2026.11780219).
+
+It extends the original CompLiTT pipeline:
 
 > L. H. da Silva Resende, R. P. Lopes, and A. D. Bravo, "CompLiTT: An end-to-end pipeline for processing and summarizing historical books," in *International Conference on Optimization, Learning Algorithms and Applications*, 2026 (in press).
-
-The paper describing this extended version is currently under review; its citation will be added here once it is published.
 
 Developed within the project *"CompLiTT — Computatio Litterarum limitis: Calculations of literary culture on the border"*, reference 2023.11359.PEX (DOI: 10.54499/2023.11359.PEX).
 
